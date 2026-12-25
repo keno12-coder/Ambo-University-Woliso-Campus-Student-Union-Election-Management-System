@@ -1,0 +1,201 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background-color: #123c69;
+    color: #fff;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+/* Navigation */
+nav {
+    background-color: #092b4c;
+    padding: 12px 16px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 16px;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #ffc107;
+}
+
+/* Main Section */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 16px;
+    text-align: center;
+}
+
+main h2 {
+    color: #123c69;
+    margin-bottom: 12px;
+}
+
+main p {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+/* Action Links / Buttons in Main */
+main a {
+    display: inline-block;
+    background-color: #123c69;
+    color: #fff;
+    padding: 10px 20px;
+    margin: 8px 4px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: background-color 0.2s ease;
+}
+
+main a:hover {
+    background-color: #092b4c;
+}
+
+/* Registration Form */
+main form {
+    max-width: 480px;
+    margin: 24px auto;
+    padding: 28px 24px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #123c69;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #fff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #123c69;
+    box-shadow: 0 0 0 3px rgba(18, 60, 105, 0.15);
+}
+
+/* Register Button */
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    background-color: #123c69;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+form button:hover {
+    background-color: #092b4c;
+}
+
+/* Footer */
+footer {
+    background-color: #092b4c;
+    color: #fff;
+    text-align: center;
+    padding: 20px 16px;
+    font-size: 14px;
+}
+
+
+/* Registration Page Improvements */
+
+.registration-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.registration-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #123c69;
+}
+
+.registration-container button {
+    margin-top: 10px;
+}
+
+.registration-container input,
+.registration-container select {
+    transition: 0.3s;
+}
+
+.registration-container input:focus,
+.registration-container select:focus {
+    border-color: #123c69;
+    box-shadow: 0 0 5px rgba(18, 60, 105, 0.2);
+}
+
+.registration-container .login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .registration-container {
+        margin: 20px;
+        padding: 20px;
+    }
+}
